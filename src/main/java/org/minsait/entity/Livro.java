@@ -6,11 +6,8 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
-import jakarta.validation.constraints.Max;
-import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "livro")
@@ -29,17 +26,13 @@ public class Livro {
     private String autor;
 
     @NotBlank(message = "O ISBN é obrigatório")
-    @Size(min = 13, max = 13, message = "O ISBN deve conter exatamente 13 caracteres")
     @Column(nullable = false, unique = true, length = 13)
     private String isbn;
 
     @NotNull(message = "O ano da publicação é obrigatório")
-    @Min(value = 1500, message = "O ano da publicação deve ser maior ou igual a 1500")
-    @Max(value = 2026, message = "O ano da publicação deve ser menor ou igual a 2026")
     @Column(nullable = false)
     private Integer anoPublicacao;
 
-    @NotNull(message = "A disponibilidade é obrigatória")
     @Column(nullable = false)
     private Boolean disponivel = true;
 
@@ -75,7 +68,7 @@ public class Livro {
         this.isbn = isbn;
     }
 
-    public Integer getanoAnoPublicacao() {
+    public Integer getAnoPublicacao() {
         return anoPublicacao;
     }
 
