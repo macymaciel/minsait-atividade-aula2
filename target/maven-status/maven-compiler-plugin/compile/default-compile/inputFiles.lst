@@ -1,1 +1,6 @@
+/workspaces/minsait-atividade-aula2/src/main/java/org/minsait/controller/LivroController.java
+/workspaces/minsait-atividade-aula2/src/main/java/org/minsait/dto/LivroRequestDTO.java
+/workspaces/minsait-atividade-aula2/src/main/java/org/minsait/dto/LivroResponseDTO.java
 /workspaces/minsait-atividade-aula2/src/main/java/org/minsait/entity/Livro.java
+/workspaces/minsait-atividade-aula2/src/main/java/org/minsait/repository/LivroRepository.java
+/workspaces/minsait-atividade-aula2/src/main/java/org/minsait/service/LivroService.java

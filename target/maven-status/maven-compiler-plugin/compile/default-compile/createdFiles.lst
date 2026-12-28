@@ -1,1 +1,6 @@
+org/minsait/dto/LivroRequestDTO.class
+org/minsait/dto/LivroResponseDTO.class
+org/minsait/controller/LivroController.class
 org/minsait/entity/Livro.class
+org/minsait/repository/LivroRepository.class
+org/minsait/service/LivroService.class
