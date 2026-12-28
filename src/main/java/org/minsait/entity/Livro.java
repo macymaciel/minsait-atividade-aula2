@@ -17,25 +17,28 @@ public class Livro {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "O título do livro é obrigatório")
+    @NotBlank(message = "O título do livro é obrigatório.")
     @Column(nullable = false, length = 150)
     private String titulo;
 
-    @NotBlank(message = "O nome do autor é obrigatório")
+    @NotBlank(message = "O nome do autor é obrigatório.")
     @Column(nullable = false, length = 100)
     private String autor;
 
-    @NotBlank(message = "O ISBN é obrigatório")
+    @NotBlank(message = "O ISBN é obrigatório.")
     @Column(nullable = false, unique = true, length = 13)
     private String isbn;
 
-    @NotNull(message = "O ano da publicação é obrigatório")
+    @NotNull(message = "O ano da publicação é obrigatório.")
     @Column(nullable = false)
     private Integer anoPublicacao;
 
     @Column(nullable = false)
     private Boolean disponivel = true;
 
+    public Livro() {
+    }
+ 
     public Long getId() {
         return id;
     }
