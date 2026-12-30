@@ -70,3 +70,20 @@ curl -i -X PATCH http://localhost:8080/livros/1/devolver
 As duas operações retornam o livro atualizado, com `disponivel: false` após emprestar e `true` após devolver.
 
 > O banco usa a porta `5433` no host e `5432` dentro do contêiner. A atualização automática do esquema é indicada somente para desenvolvimento.
+
+
+[INFO] 
+[INFO] --- failsafe:3.5.6:integration-test (default) @ rest-service ---
+[INFO] 
+[INFO] --- quarkus:3.40.1.2:native-image-agent (default-native-image-agent) @ rest-service ---
+[INFO] 
+[INFO] --- quarkus:3.40.1.2:build-enhanced-artifact (default-build-enhanced-artifact) @ rest-service ---
+[INFO] 
+[INFO] --- failsafe:3.5.6:verify (default) @ rest-service ---
+[INFO] No tests to run.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  35.468 s
+[INFO] Finished at: 2026-12-30T11:44:09Z
+[INFO] ------------------------------------------------------------------------
